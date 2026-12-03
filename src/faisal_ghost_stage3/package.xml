@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>faisal_ghost_stage3</name>
+  <version>8.0.0</version>
+  <description>Ghost V8: sensor-only Stage 3 racing controller. Learns the track from its own LiDAR and odometry in practice, races a minimum-curvature line with a delay-aware gain-scheduled LQR, and falls back to footprint-aware reactive driving.</description>
+  <maintainer email="faisal@example.invalid">Faisal Zahid</maintainer>
+  <license>MIT</license>
+  <buildtool_depend>ament_python</buildtool_depend>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>ackermann_msgs</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-scipy</exec_depend>
+  <export><build_type>ament_python</build_type></export>
+</package>
